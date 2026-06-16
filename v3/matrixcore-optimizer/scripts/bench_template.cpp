@@ -2,7 +2,7 @@
  * DCU MatrixCore GEMM Benchmark Template
  *
  * Compile:
- *   hipcc -std=c++17 --offload-arch=gfx928 -O3 -o bench_gemm bench_template.cpp
+ *   hipcc -std=c++17 --offload-arch=gfx928 -O2 -o bench_gemm bench_template.cpp
  *
  * Usage:
  *   ./bench_gemm [M] [N] [K] [dtype]
